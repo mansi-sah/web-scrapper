@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # WebScraper – MERN Stack
 
@@ -108,3 +109,7 @@ This project is developed for educational purposes. Users should respect website
 ---
 
 Built using the MERN stack.
+=======
+# Web-Scrapper
+A full-stack Web Scraper application built using the MERN stack and Cheerio, featuring secure JWT authentication, website data extraction, and MongoDB-based storage, retrieval, and deletion through a responsive dashboard.
+>>>>>>> 13b49db65b42024414f4a91e92139ff926f97189
